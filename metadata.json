@@ -1,0 +1,6 @@
+{
+  "name": "Buku Induk Siswa Digital (BISD)",
+  "description": "Aplikasi Buku Induk Siswa Digital untuk SD/MI, SMP/MTs, SMA/MA, dan SMK berbasis React, TypeScript, Tailwind CSS, dan Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
